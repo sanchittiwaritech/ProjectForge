@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROJECTFORGE — Free Engineering Project Blueprint Generator</title>
+<meta name="description" content="PROJECTFORGE turns any engineering student idea into a build-ready plan: component list with market prices, BOM, 3D CAD guide, wiring, roadmap &amp; software code.">
+<meta name="keywords" content="engineering projects, project blueprint generator, hardware project ideas, software project ideas, BOM calculator, project roadmap, student mini projects, final year projects, PROJECTFORGE">
+<meta name="author" content="PROJECTFORGE">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://projectforge.netlify.app/">
+<!-- After Google Search Console verification, paste its <meta name="google-site-verification" ...> tag on the next line -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PROJECTFORGE">
+<meta property="og:title" content="PROJECTFORGE — Free Engineering Project Blueprint Generator">
+<meta property="og:description" content="Turn any engineering student idea into a build-ready plan: components with market prices, BOM, 3D CAD assembly guide, wiring, roadmap and software starter code.">
+<meta property="og:url" content="https://projectforge.netlify.app/">
+<meta property="og:image" content="https://projectforge.netlify.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PROJECTFORGE — Free Engineering Project Blueprint Generator">
+<meta name="twitter:description" content="Turn any engineering student idea into a build-ready plan: components with market prices, BOM, 3D CAD assembly guide, wiring, roadmap and software starter code.">
+<meta name="twitter:image" content="https://projectforge.netlify.app/icons/icon-512.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "PROJECTFORGE",
+  "alternateName": "ProjectForge Engineering Blueprint Generator",
+  "url": "https://projectforge.netlify.app/",
+  "description": "PROJECTFORGE turns any engineering student idea into a build-ready plan: component list with market prices, BOM, 3D CAD guide, wiring, roadmap and software starter code.",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+  "inLanguage": "en"
+}
+</script>
+<meta name="theme-color" content="#0d0f13">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PROJECTFORGE">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚒️</text></svg>">
+</head>
+<body>
+
+<header class="topbar no-print">
+  <a class="brand" href="index.html"><span class="brand-mark">⚒</span> PROJECT<span class="accent">FORGE</span></a>
+  <nav class="topnav">
+    <a href="index.html" class="active">Home</a>
+    <a href="generator.html">Generator</a>
+    <a href="guide.html">Guide</a>
+    <a href="thank-you.html">Thank You</a>
+    <button type="button" id="installBtn" class="install-btn" hidden>📲 Install app</button>
+    <span class="history-pill" id="historyCount">0 blueprints saved</span>
+  </nav>
+</header>
+<p id="installHint" class="install-hint no-print" hidden></p>
+
+<section class="hero no-print">
+  <h1>Idea in. <span class="accent">Build-ready blueprint</span> out.</h1>
+  <p>Tell PROJECTFORGE your hardware or software idea. It returns the full plan:
+     project description, components with market prices, BOM, efficiency analysis,
+     a step-by-step 3D assembly guide, wiring, workflow and a week-by-week roadmap.</p>
+  <div class="hero-chips">
+    <span>📋 Component list + market price</span><span>🧾 BOM &amp; budget fit</span>
+    <span>⚡ Efficiency analysis</span><span>🧊 3D CAD studio</span>
+    <span>🗺 Roadmap &amp; testing plan</span>
+  </div>
+  <div class="cta-row">
+    <a class="btn-cta" href="generator.html">⚒ Forge a project</a>
+    <a class="btn-cta ghost" href="guide.html">How it works →</a>
+  </div>
+</section>
+
+<main class="home-wrap">
+  <div class="steps3" id="how">
+    <div class="feature-card"><div class="fc-icon">💡</div><h3>1. Describe the idea</h3><p>One or two sentences is enough — “a robot that follows a black line”, “an app to track hostel complaints”, anything.</p></div>
+    <div class="feature-card"><div class="fc-icon">⚒️</div><h3>2. PROJECTFORGE plans it</h3><p>Components &amp; materials with market prices, BOM, efficiency, wiring, software design &amp; code, safety and a phased workflow.</p></div>
+    <div class="feature-card"><div class="fc-icon">🧊</div><h3>3. Build it step by step</h3><p>Follow the 3D CAD studio module-by-module, tick off procurement &amp; testing checklists, then print or download the blueprint.</p></div>
+  </div>
+
+  <div class="feature-grid">
+    <div class="feature-card">📋<h4>Component list</h4><p>Name, quantity, what it does, unit market price &amp; efficiency for every part.</p></div>
+    <div class="feature-card">🧾<h4>BOM &amp; budget fit</h4><p>Itemised bill of materials with contingency, compared against your budget.</p></div>
+    <div class="feature-card">⚡<h4>Efficiency &amp; power budget</h4><p>Per-component ratings, weakest-link upgrades and a sized power supply.</p></div>
+    <div class="feature-card">🔌<h4>Wiring / architecture</h4><p>Pin-to-pin connections for hardware, data flow for software.</p></div>
+    <div class="feature-card">🧪<h4>Testing checklist</h4><p>Unit tests, integration checks and validation steps you can tick off.</p></div>
+    <div class="feature-card">🚀<h4>Innovation &amp; scope</h4><p>Ways to make it unique and where to take it next semester.</p></div>
+  </div>
+
+  <div class="two-col" style="margin-top:16px">
+    <section class="card">
+      <h3>🔩 For hardware projects</h3>
+      <ul>
+        <li>Component list with <b>quantities, uses &amp; Indian market prices</b> (with buy links)</li>
+        <li>Materials, <b>BOM with budget-fit bar</b> and cost-saving tips</li>
+        <li><b>Efficiency analysis</b>, power budget &amp; battery sizing</li>
+        <li><b>3D CAD studio</b>: orbit, section cut, dimensions, exploded view, step-by-step assembly</li>
+        <li>Pin-to-pin <b>wiring guide</b>, firmware skeleton, safety notes</li>
+        <li>Export <b>STL for CAD/3D printers</b> + a front/top/side technical drawing (SVG)</li>
+      </ul>
+      <p><a href="generator.html">Forge a hardware project →</a></p>
+    </section>
+    <section class="card">
+      <h3>💻 For software projects</h3>
+      <ul>
+        <li>Answers <b>your</b> needs first: platform, appearance, login, must-have features</li>
+        <li><b>Programming language &amp; stack</b> recommendation with reasons</li>
+        <li><b>UI design</b>: colour palette + visual mockups of every screen</li>
+        <li><b>Database design</b>: tables &amp; fields tailored to your idea</li>
+        <li><b>Starter code files</b> for web, mobile (Flutter) or desktop (Python)</li>
+        <li>Setup steps to run it in the first 30 minutes</li>
+      </ul>
+      <p><a href="generator.html">Forge a software project →</a></p>
+    </section>
+  </div>
+
+  <section class="card" style="text-align:center">
+    <h3>⚒ Ready to forge your project?</h3>
+    <p>Free forever · No signup · Works offline once installed · Blueprints saved on your device</p>
+    <p><a class="btn-cta" href="generator.html">Open the Generator</a></p>
+  </section>
+</main>
+
+<section class="seo-content no-print">
+  <div class="seo-inner">
+    <h2>Free engineering project generator for students</h2>
+    <p>PROJECTFORGE turns a student's <strong>hardware or software project idea</strong> into a complete, build-ready blueprint in seconds — no signup, right in your browser. Describe your idea in one line ("a robot that follows a line", "an app to track hostel complaints", "a solar power bank") and PROJECTFORGE plans the whole build for you, whether it is a <strong>mini project, semester project or final-year project</strong>.</p>
+    <p>For <strong>hardware projects</strong> you get a project description, a quantity-wise <strong>component list with Indian market prices</strong>, materials required, a complete <strong>bill of materials (BOM)</strong> checked against your budget, per-component <strong>efficiency analysis</strong> and power sizing, a pin-to-pin <strong>wiring guide</strong>, an interactive <strong>3D CAD assembly studio</strong> (with STL export for CAD software and 3D printers), testing checklists, and a <strong>week-by-week workflow roadmap</strong>.</p>
+    <p>For <strong>software projects</strong> PROJECTFORGE first asks what your software needs — platform (web, mobile or desktop), appearance, login and must-have features — then recommends the right <strong>programming language and stack</strong>, designs every screen as a visual mockup in your chosen style, designs the database tables, and generates <strong>starter code files</strong> you can run immediately. <a href="guide.html">Read the full guide &amp; FAQ →</a></p>
+  </div>
+</section>
+
+<footer class="no-print">PROJECTFORGE · Forged for student engineers · Idea in, blueprint out ⚒ · <a href="thank-you.html">Thank You</a></footer>
+
+<script src="app.js"></script>
+</body>
+</html>

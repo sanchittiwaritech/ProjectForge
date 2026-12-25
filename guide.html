@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide &amp; FAQ — PROJECTFORGE | How It Works</title>
+<meta name="description" content="Learn how PROJECTFORGE works: hardware blueprints with BOM and 3D CAD studio, software design and code generation, app installation steps, and frequently asked questions.">
+<meta name="keywords" content="PROJECTFORGE guide, how to plan an engineering project, hardware project BOM guide, software project design guide, FAQ">
+<meta name="author" content="PROJECTFORGE">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://projectforge.netlify.app/guide.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PROJECTFORGE">
+<meta property="og:title" content="PROJECTFORGE Guide — How It Works">
+<meta property="og:description" content="Hardware blueprints, software design &amp; code generation, the 3D CAD studio, app installation and FAQs — everything about using PROJECTFORGE.">
+<meta property="og:url" content="https://projectforge.netlify.app/guide.html">
+<meta property="og:image" content="https://projectforge.netlify.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PROJECTFORGE Guide — How It Works">
+<meta name="twitter:description" content="Hardware blueprints, software design &amp; code generation, the 3D CAD studio, app installation and FAQs.">
+<meta name="twitter:image" content="https://projectforge.netlify.app/icons/icon-512.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is PROJECTFORGE?", "acceptedAnswer": { "@type": "Answer", "text": "PROJECTFORGE is a free web app that turns a student's hardware or software project idea into a complete build-ready blueprint with components, market prices, BOM, efficiency, a 3D assembly guide, wiring, workflow and a week-by-week roadmap." } },
+    { "@type": "Question", "name": "Is PROJECTFORGE free to use?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. PROJECTFORGE is completely free, needs no signup, and works in any modern browser. On Android and desktop Chrome it can also be installed as an app (PWA) and works offline." } },
+    { "@type": "Question", "name": "Does it work for both hardware and software projects?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Hardware projects get components with quantities and market prices, materials, a bill of materials, efficiency analysis, wiring and a 3D CAD assembly studio. Software projects instead ask about platform, appearance, login and features, then return a language recommendation, UI design mockups, database design and starter code." } },
+    { "@type": "Question", "name": "Can I download the project plan?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every blueprint can be printed or saved as PDF from the browser, downloaded as a Markdown file, and the 3D model can be exported as an STL file for CAD software and 3D printers, plus a technical drawing in SVG." } }
+  ]
+}
+</script>
+<meta name="theme-color" content="#0d0f13">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PROJECTFORGE">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚒️</text></svg>">
+</head>
+<body>
+
+<header class="topbar no-print">
+  <a class="brand" href="index.html"><span class="brand-mark">⚒</span> PROJECT<span class="accent">FORGE</span></a>
+  <nav class="topnav">
+    <a href="index.html">Home</a>
+    <a href="generator.html">Generator</a>
+    <a href="guide.html" class="active">Guide</a>
+    <a href="thank-you.html">Thank You</a>
+    <button type="button" id="installBtn" class="install-btn" hidden>📲 Install app</button>
+    <span class="history-pill" id="historyCount">0 blueprints saved</span>
+  </nav>
+</header>
+<p id="installHint" class="install-hint no-print" hidden></p>
+
+<section class="hero no-print" style="padding-top:36px">
+  <h1 style="font-size:36px">How PROJECTFORGE works</h1>
+  <p>From one idea line to a complete build plan — in under a minute. This guide explains each part, for hardware and for software.</p>
+  <div class="cta-row">
+    <a class="btn-cta" href="generator.html">⚒ Try the Generator</a>
+  </div>
+</section>
+
+<section class="seo-content no-print" style="border-top:none">
+  <div class="seo-inner">
+    <h2>The 3 steps</h2>
+    <ol>
+      <li><strong>Describe the idea.</strong> One or two sentences is enough — what it does and who it helps. Pick from the ready examples if you want a head start.</li>
+      <li><strong>PROJECTFORGE plans it.</strong> It detects your project domain, asks software-specific questions when needed, and generates a section-wise blueprint matched to your field, budget, skill level and timeline.</li>
+      <li><strong>Build it step by step.</strong> Follow the assembly steps, tick off procurement and testing checklists, then print/PDF or download your blueprint file.</li>
+    </ol>
+
+    <h2>Hardware blueprints — what’s inside</h2>
+    <ul>
+      <li><strong>Project description</strong> with the problem, how it works, features and innovation points for your report.</li>
+      <li><strong>Component list</strong> — name, quantity, what each part does, Indian market price per unit with buy links, and an efficiency rating.</li>
+      <li><strong>Materials required</strong> (chassis, pipes, enclosures, consumables) with prices.</li>
+      <li><strong>Bill of Materials (BOM)</strong> — itemised total + 10% contingency, checked against your target budget with savings tips if you are over.</li>
+      <li><strong>Efficiency &amp; power budget</strong> — weakest components flagged, total power draw, and a sized battery/supply recommendation.</li>
+      <li><strong>Wiring guide</strong> — pin-to-pin connections so assembly is not guesswork.</li>
+      <li><strong>3D CAD studio</strong> (below), firmware starter code, testing checklist, procurement checklist and safety notes.</li>
+    </ul>
+
+    <h2>Software blueprints — what’s inside</h2>
+    <p>Software projects do <strong>not</strong> get hardware sections like BOM or materials. Instead, PROJECTFORGE asks about <strong>your software’s needs</strong>:</p>
+    <ul>
+      <li><strong>Platform</strong> — web app, mobile app, desktop app, or web + mobile</li>
+      <li><strong>Appearance</strong> — modern &amp; clean, dark premium, colorful &amp; friendly, or minimal</li>
+      <li><strong>Login</strong> — accounts &amp; roles, or open/single-user</li>
+      <li><strong>Must-have features</strong> — dashboard &amp; charts, search, payments, notifications, reports/PDF, chat, maps, file upload</li>
+    </ul>
+    <p>From your answers it returns a <strong>programming language &amp; stack recommendation</strong> with reasons, a <strong>visual design</strong> (colour palette + a mockup of every screen), the <strong>database tables</strong> your idea needs, and <strong>starter code files</strong> (backend routes, database schema, frontend/Flutter/Python app skeleton) with setup steps for your first 30 minutes.</p>
+
+    <h2>3D CAD Studio guide (hardware)</h2>
+    <ul>
+      <li><strong>Drag</strong> to orbit · <strong>scroll</strong> to zoom · <strong>right-drag</strong> to pan · <strong>click any part</strong> to inspect it.</li>
+      <li><strong>Views:</strong> Isometric, Top, Front, Side — plus Reset view and Auto-rotate.</li>
+      <li><strong>Styles:</strong> Shaded CAD, Wireframe, or X-Ray.</li>
+      <li><strong>Assembly step slider</strong> reveals the model module-by-module (or press ▶ Play assembly); the <strong>Exploded view</strong> slider separates the parts.</li>
+      <li><strong>Section cut</strong> slices the model with a clipping plane; <strong>Dimensions</strong> shows overall L×D×H in cm (1 unit = 10 cm).</li>
+      <li><strong>Exports:</strong> STL for CAD tools &amp; 3D printers, a front/top/side technical drawing (SVG) for your report, and a PNG screenshot of the current view.</li>
+    </ul>
+
+    <h2>Installing PROJECTFORGE as an app (PWA)</h2>
+    <ol>
+      <li><strong>Android / desktop Chrome:</strong> tap <b>📲 Install app</b> in the top bar (or browser menu ⋮ → “Install app”). It gets a home-screen icon and opens full-screen.</li>
+      <li><strong>iPhone/iPad (Safari):</strong> tap Share (⬆) → “Add to Home Screen”.</li>
+      <li>Installed, it works <strong>offline</strong> — your saved blueprints stay on your device.</li>
+    </ol>
+
+    <h2>Tips for a better blueprint</h2>
+    <ul>
+      <li>Write <strong>what it does + who it helps</strong>: “Smart irrigation that waters my terrace garden automatically using soil-moisture sensors and IoT alerts” beats “irrigation system”.</li>
+      <li>Mention <strong>special features</strong> you dream of (solar charging, app control, GPS) — they show up in the plan.</li>
+      <li>Set a <strong>realistic budget</strong> — the BOM warns you if the plan is over budget and suggests savings.</li>
+      <li>For software, tap <strong>every must-have feature</strong> that applies — screens, database and code are generated around them.</li>
+    </ul>
+
+    <h3>Frequently asked questions</h3>
+    <details><summary>What is PROJECTFORGE?</summary><p>PROJECTFORGE is a free web app that turns a student's hardware or software project idea into a complete build-ready blueprint with components, market prices, BOM, efficiency, a 3D assembly guide, wiring, workflow and a week-by-week roadmap.</p></details>
+    <details><summary>Is PROJECTFORGE free to use?</summary><p>Yes. PROJECTFORGE is completely free, needs no signup, and works in any modern browser. On Android and desktop Chrome it can also be installed as an app (PWA) and works offline.</p></details>
+    <details><summary>Does it work for both hardware and software projects?</summary><p>Yes. Hardware projects get components with quantities and market prices, materials, a BOM, efficiency analysis, wiring and a 3D CAD assembly studio. Software projects instead ask about platform, appearance, login and features, then return a language recommendation, UI design mockups, database design and starter code.</p></details>
+    <details><summary>Can I download the project plan?</summary><p>Yes. Every blueprint can be printed or saved as PDF from the browser, downloaded as a Markdown file, and the 3D model can be exported as an STL file for CAD software and 3D printers, plus a technical drawing in SVG.</p></details>
+
+    <p style="text-align:center;margin-top:28px"><a class="btn-cta" href="generator.html">⚒ Forge my project</a></p>
+  </div>
+</section>
+
+<footer class="no-print">PROJECTFORGE · Forged for student engineers · Idea in, blueprint out ⚒ · <a href="thank-you.html">Thank You</a></footer>
+
+<script src="app.js"></script>
+</body>
+</html>

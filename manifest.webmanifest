@@ -1,0 +1,54 @@
+{
+  "name": "PROJECTFORGE — Project Blueprint Generator",
+  "short_name": "PROJECTFORGE",
+  "description": "Turn a hardware or software idea into a build-ready blueprint: components with market prices, BOM, efficiency, 3D assembly guide, workflow and roadmap.",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0d0f13",
+  "theme_color": "#0d0f13",
+  "lang": "en",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Forge a project",
+      "short_name": "Forge",
+      "description": "Go straight to the blueprint generator",
+      "url": "./generator.html"
+    },
+    {
+      "name": "How it works",
+      "short_name": "How it works",
+      "description": "See how PROJECTFORGE works",
+      "url": "./guide.html"
+    },
+    {
+      "name": "Thank You",
+      "short_name": "Thank You",
+      "description": "A message from Marco, Developer & Creator",
+      "url": "./thank-you.html"
+    }
+  ]
+}

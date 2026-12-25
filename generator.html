@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Generator — PROJECTFORGE | Forge Your Project Blueprint</title>
+<meta name="description" content="Forge a complete engineering project blueprint: hardware components with market prices, BOM, 3D CAD studio, wiring and roadmap — or software language, UI design, database and starter code.">
+<meta name="keywords" content="engineering project generator, hardware project blueprint, software project planner, BOM calculator, project roadmap generator, PROJECTFORGE">
+<meta name="author" content="PROJECTFORGE">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://projectforge.netlify.app/generator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PROJECTFORGE">
+<meta property="og:title" content="PROJECTFORGE Generator — Forge Your Project Blueprint">
+<meta property="og:description" content="Describe your idea, get a build-ready blueprint: components, BOM, 3D CAD guide, wiring, roadmap — or software design and code.">
+<meta property="og:url" content="https://projectforge.netlify.app/generator.html">
+<meta property="og:image" content="https://projectforge.netlify.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PROJECTFORGE Generator — Forge Your Project Blueprint">
+<meta name="twitter:description" content="Describe your idea, get a build-ready blueprint: components, BOM, 3D CAD guide, wiring, roadmap — or software design and code.">
+<meta name="twitter:image" content="https://projectforge.netlify.app/icons/icon-512.png">
+<meta name="theme-color" content="#0d0f13">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PROJECTFORGE">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚒️</text></svg>">
+</head>
+<body>
+
+<header class="topbar no-print">
+  <a class="brand" href="index.html"><span class="brand-mark">⚒</span> PROJECT<span class="accent">FORGE</span></a>
+  <nav class="topnav">
+    <a href="index.html">Home</a>
+    <a href="generator.html" class="active">Generator</a>
+    <a href="guide.html">Guide</a>
+    <a href="thank-you.html">Thank You</a>
+    <button type="button" id="installBtn" class="install-btn" hidden>📲 Install app</button>
+    <span class="history-pill" id="historyCount">0 blueprints saved</span>
+  </nav>
+</header>
+<p id="installHint" class="install-hint no-print" hidden></p>
+
+<main class="layout">
+
+  <!-- ============ INPUT ============ -->
+  <aside class="panel form-panel no-print" id="generator">
+    <h2>🔥 Forge a project</h2>
+
+    <label for="ideaInput">Your project idea *</label>
+    <textarea id="ideaInput" rows="4" placeholder="e.g. Smart plant irrigation system that reads soil moisture and waters my garden automatically…"></textarea>
+    <p class="hint" id="ideaHint">Describe what it should do, who it helps, and any feature you dream of. The more detail, the better the blueprint.</p>
+
+    <label>Try an example</label>
+    <div class="presets" id="presets">
+      <button type="button" data-preset="irrigation">🌱 Plant Irrigation</button>
+      <button type="button" data-preset="drone">🚁 DIY Drone</button>
+      <button type="button" data-preset="solarbank">🔋 Solar Power Bank</button>
+      <button type="button" data-preset="smarthome">🏠 Smart Home</button>
+      <button type="button" data-preset="weather">🌦 Weather Station</button>
+      <button type="button" data-preset="health">❤️ Health Monitor</button>
+      <button type="button" data-preset="robot">🤖 Line-Follower Robot</button>
+      <button type="button" data-preset="software">💻 Library Management App</button>
+    </div>
+
+    <label>Project type</label>
+    <div class="segmented" id="typeGroup" role="radiogroup">
+      <button type="button" data-type="hardware" class="active">🔩 Hardware</button>
+      <button type="button" data-type="software">💻 Software</button>
+      <button type="button" data-type="both">🔗 Both</button>
+    </div>
+
+    <div class="grid2">
+      <div>
+        <label for="fieldSel">Engineering field</label>
+        <select id="fieldSel">
+          <option>Electronics &amp; Communication</option>
+          <option>Computer / IT</option>
+          <option>Mechanical</option>
+          <option>Electrical</option>
+          <option>Civil</option>
+          <option>Bio-Medical</option>
+          <option>Other / Interdisciplinary</option>
+        </select>
+      </div>
+      <div>
+        <label for="skillSel">Skill level</label>
+        <select id="skillSel">
+          <option value="beginner">Beginner</option>
+          <option value="intermediate" selected>Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div>
+        <label for="budgetInput">Target budget (₹)</label>
+        <input id="budgetInput" type="number" min="500" step="500" value="15000">
+      </div>
+      <div>
+        <label for="weeksSel">Timeline</label>
+        <select id="weeksSel">
+          <option value="4">4 weeks (fast)</option>
+          <option value="6">6 weeks</option>
+          <option value="8" selected>8 weeks</option>
+          <option value="12">12 weeks (full semester)</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="swQuestions" hidden>
+      <h3 style="margin:20px 0 2px;font-size:15px;color:var(--accent2)">💻 Software needs — answer these, PROJECTFORGE designs around them</h3>
+      <div class="grid2">
+        <div>
+          <label for="swPlatformSel">Where will it run?</label>
+          <select id="swPlatformSel">
+            <option>Web app</option>
+            <option>Mobile app</option>
+            <option>Desktop app</option>
+            <option>Web + Mobile (PWA)</option>
+          </select>
+        </div>
+        <div>
+          <label for="swStyleSel">Appearance / look</label>
+          <select id="swStyleSel">
+            <option>Modern &amp; clean</option>
+            <option>Dark premium</option>
+            <option>Colorful &amp; friendly</option>
+            <option>Minimal simple</option>
+          </select>
+        </div>
+      </div>
+      <label for="swLoginSel">User accounts / login needed?</label>
+      <select id="swLoginSel">
+        <option value="yes">Yes — accounts &amp; login</option>
+        <option value="no">No — open / single user</option>
+      </select>
+      <label>Must-have features (tap all that apply)</label>
+      <div class="presets" id="swFeatures">
+        <button type="button" class="feat-chip" data-feature="Dashboard & charts">📊 Dashboard &amp; charts</button>
+        <button type="button" class="feat-chip" data-feature="Search & filters">🔎 Search &amp; filters</button>
+        <button type="button" class="feat-chip" data-feature="Payments">💳 Payments</button>
+        <button type="button" class="feat-chip" data-feature="Notifications">🔔 Notifications / Email</button>
+        <button type="button" class="feat-chip" data-feature="Reports & PDF export">📄 Reports &amp; PDF export</button>
+        <button type="button" class="feat-chip" data-feature="Chat / Messages">💬 Chat / Messages</button>
+        <button type="button" class="feat-chip" data-feature="Maps & location">🗺 Maps &amp; location</button>
+        <button type="button" class="feat-chip" data-feature="File upload">📁 File upload</button>
+      </div>
+    </div>
+
+    <button id="generateBtn" class="btn-primary">⚒ Forge my blueprint</button>
+    <button id="demoBtn" class="btn-ghost">Load a demo idea instead</button>
+
+    <div class="history-box">
+      <h3>📂 My blueprints</h3>
+      <div id="historyList"><p class="hint">Nothing forged yet. Your blueprints are saved in this browser.</p></div>
+    </div>
+  </aside>
+
+  <!-- ============ OUTPUT ============ -->
+  <section class="output">
+    <div id="emptyState" class="empty-state no-print">
+      <div class="feature-card" style="text-align:center;padding:42px 26px">
+        <div class="fc-icon" style="font-size:44px">⚒️</div>
+        <h3 style="margin:14px 0 8px">Your blueprint will appear here</h3>
+        <p style="max-width:580px;margin:0 auto">Describe your idea in the form, choose <b>Hardware / Software / Both</b>, set your budget and timeline — then hit <b>Forge my blueprint</b>. A complete section-wise plan (components or code, BOM or design, 3D studio, roadmap…) will be generated on this side.</p>
+        <p style="color:var(--muted);font-size:13.5px;margin-top:10px">New to PROJECTFORGE? <a href="guide.html">Read the guide →</a></p>
+      </div>
+    </div>
+
+    <div id="result" class="result" hidden>
+      <div class="result-head no-print">
+        <div>
+          <h2 id="resTitle"></h2>
+          <div id="resBadges" class="badges"></div>
+        </div>
+        <div class="actions">
+          <button id="printBtn" class="btn-small">🖨 Print / PDF</button>
+          <button id="mdBtn" class="btn-small">⬇ Download .md</button>
+          <button id="copyBtn" class="btn-small">📋 Copy summary</button>
+        </div>
+      </div>
+      <div id="sections"></div>
+      <p class="disclaimer" id="resultDisclaimer">Prices are indicative Indian market prices (₹) for planning — verify live prices via the buy links before purchasing. Always follow safety notes for batteries, motors and mains power.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="no-print">PROJECTFORGE · Forged for student engineers · Idea in, blueprint out ⚒ · <a href="thank-you.html">Thank You</a></footer>
+
+<script src="app.js"></script>
+</body>
+</html>
